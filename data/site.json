@@ -56,6 +56,10 @@
         "social",
         "coffee beans co.",
         "branding identity"
+      ],
+      "tools": [
+        "Illustrator",
+        "Photoshop"
       ]
     },
     {
@@ -80,7 +84,11 @@
       ],
       "status": "published",
       "links": [],
-      "keywords": []
+      "keywords": [],
+      "tools": [
+        "Illustrator",
+        "Photoshop"
+      ]
     },
     {
       "id": "kassy",
@@ -104,7 +112,11 @@
       ],
       "status": "published",
       "links": [],
-      "keywords": []
+      "keywords": [],
+      "tools": [
+        "Illustrator",
+        "Photoshop"
+      ]
     },
     {
       "id": "serrah",
